@@ -7,6 +7,13 @@ export const projectFilters = [
 
 export const projects = [
   {
+    title: "KeyboardFight",
+    category: "web",
+    featured: true,
+    description: "Joc de preguntes i combat 2D al navegador. Els encerts es converteixen en atacs, i les ratxes i l’especialitat de cada personatge permeten fer cops més potents. Es pot jugar contra un altre jugador en temps real o contra la IA.",
+    technologies: ["TypeScript", "Phaser", "Vite", "Node.js", "Express", "Socket.IO", "SQLite", "MongoDB", "Firebase Authentication"],
+  },
+  {
     title: "GameShelf",
     category: "apple",
     description: "Prototip de catàleg de videojocs amb dades de mostra, cerca, filtres i fitxes de detall. La vista del catàleg es pot explorar des de la previsualització d’Xcode.",

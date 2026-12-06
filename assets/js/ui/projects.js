@@ -2,13 +2,14 @@ const createProjectCard = (project) => {
   const tags = project.technologies.map((technology) => `<li>${technology}</li>`).join("");
 
   return `
-    <article class="project-card">
+    <article class="project-card${project.featured ? " project-card-featured" : ""}">
+      ${project.featured ? '<p class="project-featured-label">Projecte destacat</p>' : ""}
       <h3>${project.title}</h3>
       <p>${project.description}</p>
       <ul class="tag-list" aria-label="Tecnologies">${tags}</ul>
-      <div class="project-links">
+      ${project.repositoryUrl ? `<div class="project-links">
         <a class="text-link" href="${project.repositoryUrl}" target="_blank" rel="noreferrer" aria-label="Veure codi de ${project.title}">Veure codi <span aria-hidden="true">↗</span></a>
-      </div>
+      </div>` : ""}
     </article>
   `;
 };
