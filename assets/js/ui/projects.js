@@ -1,26 +1,14 @@
-const createLink = (label, url) => {
-  if (!url) return "";
-
-  return `<a class="text-link" href="${url}" target="_blank" rel="noreferrer">${label} <span aria-hidden="true">↗</span></a>`;
-};
-
 const createProjectCard = (project) => {
   const tags = project.technologies.map((technology) => `<li>${technology}</li>`).join("");
-  const links = [
-    createLink("Veure projecte", project.demoUrl),
-    createLink("Veure codi", project.repositoryUrl),
-  ].filter(Boolean).join("");
 
   return `
     <article class="project-card">
-      <div class="project-meta">
-        <span>${project.type}</span>
-        <span class="project-status">${project.status}</span>
-      </div>
       <h3>${project.title}</h3>
       <p>${project.description}</p>
       <ul class="tag-list" aria-label="Tecnologies">${tags}</ul>
-      ${links ? `<div class="project-links">${links}</div>` : ""}
+      <div class="project-links">
+        <a class="text-link" href="${project.repositoryUrl}" target="_blank" rel="noreferrer" aria-label="Veure codi de ${project.title}">Veure codi <span aria-hidden="true">↗</span></a>
+      </div>
     </article>
   `;
 };
@@ -35,7 +23,7 @@ export const initProjects = ({ projects, filters }) => {
   const renderProjects = (activeFilter = "all") => {
     const visibleProjects = activeFilter === "all"
       ? projects
-      : projects.filter((project) => project.categories.includes(activeFilter));
+      : projects.filter((project) => project.category === activeFilter);
 
     projectList.innerHTML = visibleProjects.length
       ? visibleProjects.map(createProjectCard).join("")

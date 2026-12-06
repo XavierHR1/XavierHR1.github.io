@@ -37,19 +37,16 @@
 .prose { color: var(--ink-soft); font-size: clamp(1.05rem, 1.6vw, 1.24rem); }
 .prose p + p { margin-top: 1.5rem; }
 .skills-grid, .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .skill-card, .project-card { padding: 1.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); box-shadow: 0 8px 25px rgb(15 23 42 / 4%); }
 .skill-icon { display: grid; width: 44px; aspect-ratio: 1; margin-bottom: 2.8rem; color: var(--accent-dark); background: rgb(115 87 255 / 10%); border-radius: 12px; place-items: center; font: 800 .85rem ui-monospace, monospace; }
 .tag-list { display: flex; flex-wrap: wrap; gap: .55rem; padding: 0; margin: 1.2rem 0 0; list-style: none; }
 .tag-list li { padding: .35rem .65rem; color: var(--ink-soft); background: var(--muted); border-radius: 99px; font-size: .74rem; font-weight: 700; }
-.heading-with-copy { display: flex; align-items: end; justify-content: space-between; gap: 3rem; }
-.heading-with-copy > p { max-width: 390px; color: var(--ink-soft); }
 .filters { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: 1.5rem; }
 .filter-button { padding: .58rem .9rem; color: var(--ink-soft); background: transparent; border: 1px solid var(--line); border-radius: 99px; cursor: pointer; font-size: .8rem; font-weight: 800; }
 .filter-button:hover, .filter-button.is-active { color: white; background: var(--ink); border-color: var(--ink); }
 .filter-status { min-height: 1.5em; margin: 0 0 1rem; color: var(--ink-soft); font-size: .84rem; }
-.project-card { display: flex; min-height: 330px; flex-direction: column; }
-.project-meta { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 2rem; color: var(--accent-dark); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.project-status { color: var(--ink-soft); }
+.project-card { display: flex; flex-direction: column; }
 .project-card p { color: var(--ink-soft); }
 .project-card .tag-list { margin-top: auto; padding-top: 1.5rem; }
 .project-links { display: flex; gap: 1rem; margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
