@@ -34,11 +34,4 @@ export const projects = [
     technologies: ["Kotlin", "Jetpack Compose", "Cloud Firestore"],
     repositoryUrl: "https://github.com/XavierHR1/HorseApp",
   },
-  {
-    title: "Portafoli web modular",
-    category: "web",
-    description: "Projecte intermodular de DAM que integra estructura, estil, accessibilitat i filtratge de projectes amb JavaScript.",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    repositoryUrl: "https://github.com/XavierHR1/XavierHR1.github.io",
-  },
 ];

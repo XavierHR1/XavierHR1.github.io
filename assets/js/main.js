@@ -1,5 +1,5 @@
 import { education } from "./data/education.js";
-import { projectFilters, projects } from "./data/projects.js?v=20261206-2";
+import { projectFilters, projects } from "./data/projects.js?v=20261206-3";
 import { renderEducation } from "./ui/education.js";
 import { initNavigation } from "./ui/navigation.js?v=20261206";
 import { initProjects } from "./ui/projects.js?v=20261206-2";
