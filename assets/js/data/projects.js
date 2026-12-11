@@ -21,6 +21,12 @@ export const projects = [
     repositoryUrl: "https://github.com/XavierHR1/GameShelf",
   },
   {
+    title: "LlistaCompra",
+    category: "android",
+    description: "Aplicació Android per crear i compartir llistes de la compra i marcar els productes a mesura que els compres. Inclou un catàleg de productes i suggereix la categoria de cada article a partir del nom. Desenvolupada amb Javier Santos com a projecte intermodular de DAM2.",
+    technologies: ["Kotlin", "Jetpack Compose", "Material 3", "Firebase Authentication", "Cloud Firestore"],
+  },
+  {
     title: "FitnessApp",
     category: "android",
     description: "Aplicació Android amb un catàleg d’exercicis, registre del pes corporal, càlcul de l’IMC i edició del perfil.",
